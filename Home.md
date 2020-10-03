@@ -1,6 +1,6 @@
 **# # Free invoicing software for your business needs. Are you ready for the future?**
 
-The MEWEBTEK[invoicing software](https://www.mewebtek.com/) simplifies the processes of sending and receiving electronic invoices in multinational environments. It is the solution for those companies that operate in different markets based on centralized management systems and who need to be able to handle these documents in accordance with the legislation of each individual country.
+The MEWEBTEK [invoicing software](https://www.mewebtek.com/) simplifies the processes of sending and receiving electronic invoices in multinational environments. It is the solution for those companies that operate in different markets based on centralized management systems and who need to be able to handle these documents in accordance with the legislation of each individual country.
 
 ## The way to lower the cost of your invoice? invoicing software!
 
